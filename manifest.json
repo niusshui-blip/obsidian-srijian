@@ -1,0 +1,9 @@
+{
+  "id": "srijian",
+  "name": "Srijian 日鉴",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Today's timeline and reviews from Srijian (日鉴, a Mac app) in your sidebar: confirm reviews into your daily note, search and ask Srijian, save a selection. Needs Srijian on the same Mac; basic features are free. Local only, no network.",
+  "author": "Srijian 日鉴",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,10 @@
+.srijian-view { padding: 8px 12px; }
+.srijian-muted { color: var(--text-muted); font-size: var(--font-ui-smaller); }
+.srijian-timeline { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--background-modifier-border); margin: 6px 0 2px; }
+.srijian-timeline > div { height: 100%; }
+.srijian-axis { display: flex; justify-content: space-between; }
+.srijian-pending { border: 1px solid var(--background-modifier-border); border-radius: 6px; padding: 8px; margin: 8px 0; }
+.srijian-pending pre { white-space: pre-wrap; font-size: var(--font-ui-smaller); max-height: 220px; overflow: auto; }
+.srijian-hit { padding: 6px 0; border-bottom: 1px solid var(--background-modifier-border); cursor: pointer; }
+.srijian-hit:hover { background: var(--background-modifier-hover); }
+.srijian-tag { font-size: var(--font-ui-smaller); border: 1px solid var(--interactive-accent); color: var(--interactive-accent); border-radius: 8px; padding: 0 5px; margin-right: 6px; }
