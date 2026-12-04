@@ -25,6 +25,15 @@
 
 装到库里：把 `manifest.json`、`main.js`、`styles.css` 放进 `<库>/.obsidian/plugins/srijian/`，在 Obsidian「第三方插件」里打开。上架社区插件市场的提交等作者在场再做。
 
+
+## Disclosures
+
+- **Requires a companion app.** This plugin only works with Srijian (日鉴), a separate macOS app that must be installed on the same Mac: https://srijian.github.io/en.html. The Srijian app itself is closed source; this plugin is open source (MIT).
+- **Payment is required for full access.** The Srijian app has a free version (it keeps recording, and you can browse and search the last 30 days). AI-written reviews and older records need a paid plan. The plugin itself is free.
+- **No network use.** The plugin makes no network requests and has no telemetry.
+- **Accesses files outside the vault.** To talk to the Srijian app on the same Mac, the plugin reads `~/Library/Application Support/Srijian/plugin.json` (a local token the app writes), runs the app's own read-only command (`ScreenMemory --plugin today | search <query>`), and opens `srijian://` links so the running app can confirm a review or save a selection. Nothing else outside your vault is read or written.
+- Desktop only (macOS).
+
 ---
 
 # Srijian · Obsidian plugin
