@@ -171,7 +171,7 @@ class InputModal extends Modal {
   onOpen()       {
     this.titleEl.setText(this.title);
     const input = this.contentEl.createEl("input", { type: "text", placeholder: this.placeholder });
-    input.style.width = "100%";
+    input.addClass("srijian-full-width");
     input.addEventListener("keydown", (event               ) => {
       if (event.key === "Enter" && input.value.trim()) { this.close(); this.done(input.value.trim()); }
     });
@@ -264,11 +264,11 @@ class SrijianPlugin extends Plugin {
 
   async openView()                {
     const existing = this.app.workspace.getLeavesOfType(VIEW_TYPE);
-    if (existing.length > 0) { this.app.workspace.revealLeaf(existing[0]); return; }
+    if (existing.length > 0) { await this.app.workspace.revealLeaf(existing[0]); return; }
     const leaf = this.app.workspace.getRightLeaf(false);
     if (!leaf) return;
     await leaf.setViewState({ type: VIEW_TYPE, active: true });
-    this.app.workspace.revealLeaf(leaf);
+    await this.app.workspace.revealLeaf(leaf);
   }
 
   onunload()       { /* 视图由 Obsidian 收拾 */ }

@@ -1,6 +1,6 @@
 {
   "name": "obsidian-srijian",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Obsidian plugin for Srijian (日鉴): today's timeline, confirm reviews, search, ask, save a selection. Local only.",
   "main": "main.js",
   "license": "MIT",
